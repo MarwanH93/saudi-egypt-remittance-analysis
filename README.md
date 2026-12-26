@@ -4,6 +4,8 @@ Some companies charge much more than others for the same transfer. In this proje
 
 **Short answer: no, not in this data.** The 2 banks cost about 3 times more than the 4 transfer companies (10.9% and 3.2%), but they are not faster and they do not have better coverage in Egypt.
 
+**Why this project:** I worked in money transfers in Saudi Arabia, at Bank AlJazira (Fawri). I saw how fees and exchange rates change from one company to another, so I used data to check what customers get when they pay more.
+
 **Tools:** Python (pandas, matplotlib) for cleaning and analysis, Power BI for the dashboard.
 
 ![Dashboard page 1: cost, speed and coverage of each company](dashboard_companies.png)
